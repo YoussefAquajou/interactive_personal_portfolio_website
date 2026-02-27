@@ -1,0 +1,318 @@
+/* Réinitialisation de base */
+body, h1, h2, p, ul, li {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style du corps de la page */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 0;
+    margin: 0;
+}
+
+/* Barre de navigation */
+nav {
+    background-color: #444;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Logo de l'université */
+/* Style pour l'en-tête */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #f4f4f4; /* Couleur de fond optionnelle */
+    position: relative;
+}
+
+/* Conteneur des logos */
+.logo-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1230px; /* Largeur maximale de l'en-tête */
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* Logo à gauche (FPK) */
+.logo-left {
+    width: 100px; /* Ajustez la taille */
+    height: auto; /* Conserve les proportions */
+}
+
+/* Logo à droite (USMS) */
+.logo-right {
+    width: 100px; /* Ajustez la taille */
+    height: auto;
+}
+
+/* Centrage du titre sous les logos */
+header h1 {
+    text-align: center;
+    color: #444; /* Couleur du texte */
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+#modules {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+}
+
+#modules h2 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+#modules h3 {
+    color: #333;
+    margin-top: 20px;
+}
+
+#modules ul {
+    list-style-type: disc;
+    margin: 10px 20px;
+    padding: 0;
+}
+
+#modules li {
+    margin: 5px 0;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Style des sections */
+section {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Titres */
+h1 {
+    color: #444;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #555;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* Paragraphes */
+p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+/* Liens */
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Portfolio liste */
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Style du contact */
+#contact a {
+    font-weight: bold;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background-color: #007BFF;
+    color: #fff;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* Section globale */
+#projects {
+    padding: 20px;
+    text-align: center;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    margin: 20px auto;
+}
+
+#projects h2 {
+    font-size: 24px;
+    color: #007BFF;
+    margin-bottom: 20px;
+}
+
+/* Conteneur des cartes */
+.cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Carte : Style global */
+.card {
+    width: 250px;
+    height: 150px;
+    perspective: 1000px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Face avant */
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.card-front {
+    background-color: #007BFF;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card-back {
+    background-color: #f9f9f9;
+    color: #333;
+    transform: rotateY(180deg);
+    padding: 10px;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#gallery {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery-container img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.1);
+}
+
+#quote {
+    background: #007BFF;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin: 20px auto;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+#quote cite {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    opacity: 0.8;
+}
